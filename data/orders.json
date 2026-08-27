@@ -1,0 +1,59 @@
+[
+  {
+    "customer": {
+      "name": "adh",
+      "phone": "hju56654",
+      "whatsapp_number": "hju56654",
+      "email": "hgmdxb",
+      "address": "fgsnhg",
+      "address_line_2": "dmnm",
+      "city": "Mianwali",
+      "notes": "xcnc"
+    },
+    "items": [
+      {
+        "product": {
+          "id": "prod-2",
+          "name": "Imperiale Wholecut Oxford",
+          "sku": "ARLX-OXF-02",
+          "category": "Oxfords",
+          "sizes": [
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "colors": [
+            "Deep Maroon",
+            "Midnight Black"
+          ],
+          "price": 22500,
+          "discount_price": 19800,
+          "stock_qty": 12,
+          "images": [
+            "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=1000&q=80",
+            "https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=1000&q=80"
+          ],
+          "description": "Single-piece hand-burnished Italian leather wholecut Oxford with Goodyear welted leather soles and hand-waxed finish for formal elegance.",
+          "is_active": true,
+          "featured": true
+        },
+        "size": 40,
+        "color": "Deep Maroon",
+        "quantity": 1
+      }
+    ],
+    "subtotal": 19800,
+    "shipping_fee": 0,
+    "tax": 0,
+    "discount": 0,
+    "total": 19800,
+    "payment_method": "easypaisa",
+    "status": "Shipped",
+    "notes": "xcnc",
+    "id": "ord_1785000895719_567v",
+    "order_id": "ARLX-2607-0001",
+    "created_at": "2026-07-25T17:34:55.719Z"
+  }
+]

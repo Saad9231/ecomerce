@@ -1,0 +1,190 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Mianwali Royal Heritage Peshawari",
+    "sku": "ARLX-PSH-01",
+    "category": "Mianwali Heritage",
+    "sizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "colors": [
+      "Deep Mahogany",
+      "Obsidian Black",
+      "Tan Walnut"
+    ],
+    "price": 14500,
+    "discount_price": 12900,
+    "stock_qty": 24,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Hand-stitched in Mianwali by master craftsmen using full-grain Pakistani calfskin leather, reinforced tire-rubber sole, and gold-embossed velvet lining.",
+    "is_active": true,
+    "featured": true
+  },
+  {
+    "id": "prod-2",
+    "name": "Imperiale Wholecut Oxford",
+    "sku": "ARLX-OXF-02",
+    "category": "Oxfords",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "colors": [
+      "Deep Maroon",
+      "Midnight Black"
+    ],
+    "price": 22500,
+    "discount_price": 19800,
+    "stock_qty": 11,
+    "images": [
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Single-piece hand-burnished Italian leather wholecut Oxford with Goodyear welted leather soles and hand-waxed finish for formal elegance.",
+    "is_active": true,
+    "featured": true
+  },
+  {
+    "id": "prod-3",
+    "name": "Sartorial Horsebit Loafer",
+    "sku": "ARLX-LOA-03",
+    "category": "Loafers",
+    "sizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "colors": [
+      "Antique Gold Tan",
+      "Charcoal Black",
+      "Espresso Brown"
+    ],
+    "price": 18500,
+    "discount_price": 16500,
+    "stock_qty": 18,
+    "images": [
+      "https://images.unsplash.com/photo-1560343776-97c7d202ff0e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Supple calf suede and smooth nappa leather horsebit loafer featuring brushed antique gold hardware and padded leather arch support.",
+    "is_active": true,
+    "featured": true
+  },
+  {
+    "id": "prod-4",
+    "name": "Luxe Velvet Monogram Slide",
+    "sku": "ARLX-SLD-04",
+    "category": "Luxury Slides",
+    "sizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "colors": [
+      "Royal Maroon",
+      "Charcoal Gold"
+    ],
+    "price": 9500,
+    "discount_price": 8200,
+    "stock_qty": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Plush velvet upper with gold-embroidered AR LUXE crest, contoured cork-and-leather footbed for unmatched lounge luxury.",
+    "is_active": true,
+    "featured": false
+  },
+  {
+    "id": "prod-5",
+    "name": "Khaas Handcrafted Chappal",
+    "sku": "ARLX-PSH-05",
+    "category": "Peshawari Chappals",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "colors": [
+      "Rustic Tan",
+      "Deep Ebony"
+    ],
+    "price": 16000,
+    "stock_qty": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Traditional double-soled Mianwali artisan Peshawari with double-stitched leather upper and subtle gold accent buckle.",
+    "is_active": true,
+    "featured": true
+  },
+  {
+    "id": "prod-6",
+    "name": "Milano Double Monk Strap",
+    "sku": "ARLX-MNK-06",
+    "category": "Oxfords",
+    "sizes": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "colors": [
+      "Bordeaux Maroon",
+      "Deep Black"
+    ],
+    "price": 24000,
+    "discount_price": 21500,
+    "stock_qty": 8,
+    "images": [
+      "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Classic double buckle monk strap crafted from hand-selected calfskin with burnished toe and soft breathable leather lining.",
+    "is_active": true,
+    "featured": false
+  },
+  {
+    "id": "prod_1785000990338",
+    "name": "hiii",
+    "sku": "Peshwari Kheri",
+    "category": "Peshawari Chappals",
+    "sizes": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "colors": [
+      "Black"
+    ],
+    "price": 15000,
+    "stock_qty": 10000,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "description": "Handcrafted luxury leather footwear.",
+    "is_active": true,
+    "featured": false
+  }
+]
