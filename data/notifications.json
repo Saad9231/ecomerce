@@ -1,0 +1,22 @@
+[
+  {
+    "order_id": "ARLX-2607-0001",
+    "channel": "whatsapp",
+    "recipient": "owner",
+    "recipient_target": "+923008691923",
+    "message": "🚨 *NEW ORDER ALERT — AR LUXE*\n\n*Order ID:* ARLX-2607-0001\n*Customer:* adh (hju56654)\n*City:* Mianwali\n*Items:* 1x Imperiale Wholecut Oxford (Size 40)\n*Total:* PKR 19,800\n*Payment:* EASYPAISA\n\nPlease process this order immediately from admin dashboard.",
+    "status": "sent",
+    "id": "notif_1785000895830_344g",
+    "sent_at": "2026-07-25T17:34:55.830Z"
+  },
+  {
+    "order_id": "ARLX-2607-0001",
+    "channel": "whatsapp",
+    "recipient": "customer",
+    "recipient_target": "hju56654",
+    "message": "Dear adh,\n\nYour AR LUXE order *ARLX-2607-0001* has been successfully placed!\n\n*Total Amount:* PKR 19,800\n*Payment Method:* EASYPAISA\n\nView or download your official invoice slip here:\nhttp://localhost:3000/order-tracking?order_id=ARLX-2607-0001\n\nThank you for choosing AR LUXE Mianwali.",
+    "status": "sent",
+    "id": "notif_1785000895828_8pc6",
+    "sent_at": "2026-07-25T17:34:55.828Z"
+  }
+]
